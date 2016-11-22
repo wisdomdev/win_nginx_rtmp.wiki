@@ -1,1 +1,1 @@
-基于开源nginx+nginx_rtmp_moudle修改。
+Headers
